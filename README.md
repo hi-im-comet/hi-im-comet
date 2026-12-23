@@ -1,7 +1,7 @@
 
 # Hyeseong Lim | 임혜성
 
-**Aspiring Solution Architect**  
+**Solution Architect**  
 AI · Backend · Cloud Engineering
 
 Inha University | Computer Science (2021 – 2027)
